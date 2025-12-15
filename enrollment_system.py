@@ -1,3 +1,4 @@
+# Feature update applied
 name = input("Enter Full Name: ")
 address = input("Enter Address: ")
 age = int(input("Enter Age: "))
